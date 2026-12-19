@@ -4,18 +4,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>LUZ Y CLIMA</title>
+
   <meta name="theme-color" content="#0499AF">
   <meta name="description" content="Sistema de órdenes de trabajo de Luz y Clima">
 
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" type="image/png"
-    href="./luz-y-clima-logo-icon-180%20%281%29.png">
-  <link rel="apple-touch-icon"
-    href="./luz-y-clima-logo-icon-180%20%281%29.png">
+
+  <link
+    rel="icon"
+    type="image/png"
+    href="./luz-y-clima-logo-icon-180%20%281%29.png"
+  >
+
+  <link
+    rel="apple-touch-icon"
+    href="./luz-y-clima-logo-icon-180%20%281%29.png"
+  >
 
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       min-height: 100vh;
@@ -27,42 +39,48 @@
       color: #30383B;
       font-family: Arial, sans-serif;
     }
+
     .contenedor {
       width: 100%;
       max-width: 420px;
       padding: 32px 24px;
-      background: white;
+      background: #FFFFFF;
       border-radius: 16px;
       text-align: center;
       box-shadow: 0 3px 18px #00000012;
     }
+
     .logo {
       width: 120px;
       height: 120px;
       object-fit: contain;
       margin-bottom: 18px;
     }
+
     h1 {
       margin: 0 0 8px;
       color: #0499AF;
       font-size: 26px;
     }
+
     p {
       margin: 0 0 26px;
       color: #777777;
       line-height: 1.5;
     }
+
     button {
       width: 100%;
       padding: 16px;
       border: 0;
       border-radius: 9px;
       background: #0499AF;
-      color: white;
+      color: #FFFFFF;
       font-size: 16px;
       font-weight: bold;
       cursor: pointer;
     }
+
     .pie {
       margin-top: 22px;
       color: #777777;
@@ -72,24 +90,32 @@
 </head>
 
 <body>
+
   <main class="contenedor">
-    <img class="logo"
+
+    <img
+      class="logo"
       src="./luz-y-clima-logo-icon-180%20%281%29.png"
-      alt="Logo Luz y Clima">
+      alt="Logo Luz y Clima"
+    >
 
     <h1>LUZ Y CLIMA</h1>
+
     <p>Sistema de órdenes de trabajo</p>
 
     <button type="button" onclick="abrirAplicacion()">
       INGRESAR AL SISTEMA
     </button>
 
-    <div class="pie">Luz y Clima · Órdenes de trabajo</div>
+    <div class="pie">
+      Luz y Clima · Órdenes de trabajo
+    </div>
+
   </main>
 
   <script>
     const URL_APLICACION =
-      'https://script.google.com/macros/s/AKfycbyntmjfz3YaJRFf9MoEnpZd1i519ymR5mlpjy7MTHWf5KC3dp-k85KZ3SDjSc8elOWCYw/exec';
+      'https://script.google.com/macros/s/AKfycbz1KywZhRQWXRAArkIZjO2jwVS1QgIV63COkfhQMTU89vIVYN6QNdMVXvXvBptxpSXpQw/exec';
 
     function abrirAplicacion() {
       window.location.href = URL_APLICACION;
@@ -104,5 +130,6 @@
       });
     }
   </script>
+
 </body>
 </html>
