@@ -1,0 +1,22 @@
+
+{
+  "id": "./",
+  "name": "Luz y Clima - Órdenes de Trabajo",
+  "short_name": "Luz y Clima",
+  "description": "Sistema de órdenes de trabajo de Luz y Clima",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F6F7",
+  "theme_color": "#0499AF",
+  "icons": [
+    {
+      "src": "https://delgadodargainsfernando-commits.github.io/luz-y-clima-icon/luz-y-clima-logo-icon-180%20%281%29.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
